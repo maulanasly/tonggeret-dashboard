@@ -2236,9 +2236,9 @@ checksum = "5d99f8c9a7727884afe522e9bd5edbfc91a3312b36a77b5fb8926e4c31a41801"
 
 [[package]]
 name = "tonggeret"
-version = "0.4.0"
+version = "0.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2fda362146e92360e87858d231834065c8af7452b9619f53f7aa1b9197f8d61d"
+checksum = "96c12ebd810fe3867397fb689a7335d47add5397a828c6b0143b8bf997fae9cc"
 dependencies = [
  "arrow",
  "axum",
