@@ -367,7 +367,7 @@ mod tests {
         let (planned, dropped) = plan_samples("app", &scrape_of(text), &allow(), 100);
         assert_eq!(dropped, 0);
         // `a`/`b`/`c` match no allow prefix… so nothing is stored.
-        assert!(planned.is_empty());
+        assert_eq!(planned, [] as [PlannedSample; 0]);
 
         let text = "# TYPE http_x counter\nhttp_x 1\n# TYPE beruang_y gauge\nberuang_y 2\n";
         let (planned, dropped) = plan_samples("app", &scrape_of(text), &allow(), 100);
