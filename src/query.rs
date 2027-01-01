@@ -675,7 +675,7 @@ mod tests {
     fn names_lists_distinct_sorted_series() {
         let b = seeded();
         assert_eq!(b.names(), vec!["http_x".to_string(), "other".to_string()]);
-        assert!(RecentBuffer::new(10).names().is_empty());
+        assert_eq!(RecentBuffer::new(10).names(), [] as [String; 0]);
     }
 
     #[test]

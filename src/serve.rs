@@ -782,7 +782,10 @@ mod tests {
                 "/telemetry/cold/metrics_cold_b.parquet".to_string(),
             ]
         );
-        assert!(list_cold_files(Path::new("./does-not-exist")).is_empty());
+        assert_eq!(
+            list_cold_files(Path::new("./does-not-exist")),
+            [] as [String; 0]
+        );
     }
 
     #[test]
@@ -1198,7 +1201,7 @@ mod tests {
         assert_eq!(status, StatusCode::OK);
         assert_eq!(body["id"], "cfg:app");
         let (_, body) = get(app.clone(), "/api/v1/targets").await;
-        assert!(body["targets"].as_array().unwrap().is_empty());
+        assert_eq!(body["targets"], serde_json::json!([]));
 
         let (status, _) = request(app.clone(), "DELETE", "/api/v1/targets/nope", "", &[]).await;
         assert_eq!(status, StatusCode::NOT_FOUND);

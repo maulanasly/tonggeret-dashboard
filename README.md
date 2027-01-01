@@ -245,3 +245,9 @@ Arrow BigInt handling unambiguous.
   are self-hosted (see `vendor/`).
 * Empty charts with “no data” — range wider than the export window, or the
   export only contains business metrics. Widen to **All Time**.
+
+## License
+
+MIT, see [LICENSE](./LICENSE). The bundled libraries in `vendor/` and `dist/vendor/` keep
+their own licenses: Apache Arrow, FlatBuffers and ECharts (Apache-2.0), DuckDB-Wasm (MIT),
+Lucide (ISC) and tslib (0BSD).
