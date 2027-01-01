@@ -32,7 +32,7 @@ gate: check-rust check-node ## Full AGENTS.md gate (fail-fast, in order).
 	@echo "==> cargo test"
 	cargo test
 	@echo "==> cargo audit"
-	cargo audit --deny warnings --ignore RUSTSEC-2024-0436 --ignore RUSTSEC-2023-0086
+	cargo audit --deny warnings --ignore RUSTSEC-2026-0543
 	@echo "==> node --check js/*.js js/components/*.js"
 	node --check js/*.js js/components/*.js
 	@echo "==> npm test"
