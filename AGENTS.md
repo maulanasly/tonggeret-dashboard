@@ -25,7 +25,7 @@ Rust 1.85+ (collector) · Node 18+ (dashboard `npm run` scripts only) ·
 | Command | What |
 |---|---|
 | `cargo test` | unit (mapping/allowlist/config/serve/status/targets/queue incl. HTTP-level control + proxy) + e2e scrape→registry→Parquet |
-| `cargo audit` | vulnerabilities fail; `paste`/`lexical-core` informationals allowed (upstream, see tonggeret repo) |
+| `cargo audit` | vulnerabilities fail; `chrono` unmaintained notice allowed (RUSTSEC-2026-0543, Arrow needs it) |
 | `npm run mock-server` | isolated UI dev without the collector |
 
 ## Structure
